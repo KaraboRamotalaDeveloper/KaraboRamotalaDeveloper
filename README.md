@@ -7,7 +7,7 @@
 
 ## About Me
 
-Hello! I am Ramotala Karabo, a passionate software developer based in Johannesburg, South Africa. With expertise in both front-end and back-end technologies, I strive to create impactful digital experiences. My journey in software development is driven by a love for coding, design, and continuous learning.
+Hello! I am Ramotala Karabo, a passionate software developer based in Johannesburg and Free State, South Africa. With expertise in both front-end and back-end technologies, I strive to create impactful digital experiences. My journey in software development is driven by a love for coding, design, and continuous learning.
 
 ## 🛠️ Skills & Technologies
 
